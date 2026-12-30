@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Playlist Sorter+",
+  "version": "1.1.1",
+  "description": "Sort and filter whole YouTube playlists by length, watch progress and more.",
+  "icons": { "48": "icons/icon.svg", "96": "icons/icon.svg" },
+  "permissions": ["storage"],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{41046fb4-6a6d-49b7-9024-63c7db0b48dc}",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["sort.js", "youtube.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "lint": "npx web-ext@latest lint --ignore-files test docs package.json *.md",
+    "build": "npx web-ext@latest build --overwrite-dest --ignore-files test docs package.json *.md"
+  }
+}
